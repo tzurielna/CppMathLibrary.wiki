@@ -1,2 +1,2 @@
-# Math Class
-## Linear Algebra Class
+# Math Namespace
+## Linear Algebra Objects
